@@ -2,7 +2,7 @@
 
 This gem was largely created as a proof of concept in reaction to the belief, by some programmers, that Ruby's core classes should not be subclassed because of various OO principal violations and whatnot.
 
-Other programming languages, such as Java, have the concept of a `final` class which prevents the class from being subclassed You can declare a class to be final in Java like so:
+Other programming languages, such as Java, have the concept of a `final` class which prevents the class from being subclassed. You can declare a class to be final in Java like so:
 
 `public final class MyFinalClass {...}`
 
