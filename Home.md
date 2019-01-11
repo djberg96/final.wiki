@@ -6,7 +6,7 @@ Other programming languages, such as Java, have the concept of a `final` class w
 
 `public final class MyFinalClass {...}`
 
-This gem will both prevent a class from being subclassed, and prevent existing methods from being redefined.
+This gem implements similar behavior in that it will both prevent a class from being subclassed, and prevent existing methods from being redefined.
 
 # Usage
 
