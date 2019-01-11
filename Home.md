@@ -47,4 +47,4 @@ This gem only applies to classes and methods. It does not support final'ized var
 
 # Final Thoughts
 
-I have never actually used this gem in practice, nor do I particularly believe in the concept of `final` classes. If you think classes shouldn't be subclassed and/or reopened, you're probably using the wrong language.
+I have never actually used this gem in practice, nor do I particularly believe in the concept of `final` classes. If you think classes shouldn't be subclassed and/or reopened, you should probably switch to a programming language that more closely aligns with your philosophy.
