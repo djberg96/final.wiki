@@ -12,7 +12,7 @@ This gem implements similar behavior in that it will both prevent a class from b
 
 In order to use this gem simply include the `Final` module into whatever class you want to make final, and it will prevent subclasses:
 
-```
+```ruby
   require 'final'
 
   class Alpha
