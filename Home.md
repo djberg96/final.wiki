@@ -4,7 +4,9 @@ This gem was largely created as a proof of concept in reaction to the belief, by
 
 Other programming languages, such as Java, have the concept of a `final` class which prevents the class from being subclassed. You can declare a class to be final in Java like so:
 
-`public final class MyFinalClass {...}`
+```java
+public final class MyFinalClass {...}
+```
 
 This gem implements similar behavior in that it will both prevent a class from being subclassed, and prevent existing methods from being redefined.
 
